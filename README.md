@@ -30,7 +30,6 @@ Currently pursuing a Java Backend internship and deepening my understanding of d
 | :--- | :--- | :--- |
 | **[ErisTutor](https://github.com/akira-yami/ErisTutor)** | Adaptive desktop learning companion with Socratic tutoring, concept dependencies, persistent learning evidence and Live2D interaction. | Python · Godot · C# · SQLite |
 | **[BrewLite](https://github.com/akira-yami/BrewLite_A2)** | Coffee-ordering PWA developed as a team project, with transactional ordering, VNPay Sandbox, end-to-end tests and CI/CD. | Next.js · NestJS · PostgreSQL · Prisma |
-| **[Kafka Demo](https://github.com/akira-yami/Kafka_Semo)** | Order-event processing experiment with consumer groups, retry handling and dead-letter topics. | Java · Spring Boot · Kafka · Docker |
 | **[Malware Detection](https://github.com/akira-yami/malware-detection)** | Academic static-file classification research using temporal evaluation and calibrated machine learning. | Python · LightGBM · FastAPI |
 
 ## Technical Skills
