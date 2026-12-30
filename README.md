@@ -1,12 +1,10 @@
 <h1 align="center">Hi, I'm Akira.</h1>
-<p align="center"><strong>Java Backend Engineering · Software Engineering Student</strong></p>
-<p align="center">Saigon University · Ho Chi Minh City, Vietnam</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-E76F00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java" height="22" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot" height="22" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" height="22" />
-</p>
+<p align="center"><strong>Full-Stack Development · Software Engineering Student</strong></p>
+
+<p align="center">Building reliable web applications, from Java backends and data models to expressive React interfaces.</p>
+
+<p align="center"><sub>Saigon University · Ho Chi Minh City, Vietnam</sub></p>
 
 <p align="center">
   <a href="https://web.facebook.com/anhkhang.0603/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Connect on Facebook" /></a>
@@ -14,11 +12,11 @@
   <a href="https://www.linkedin.com/in/phan-anh-khang-5a136439b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" /></a>
   &nbsp;
   <a href="mailto:phananhkhang0603@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email me" /></a>
+  &nbsp;
+  <a href="https://github.com/akira-yami?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore GitHub repositories" /></a>
 </p>
 
-I work primarily with Java, Spring Boot and PostgreSQL. I am interested in how systems handle real business rules, data consistency and failures, and how those systems are tested and delivered.
-
-> <img src="https://img.shields.io/badge/Open_to_work-238636?style=flat-square" alt="Open to work" height="22" /> &nbsp; Currently looking for a **Java Backend internship**.
+> <img src="https://img.shields.io/badge/Open_to_work-238636?style=flat-square" alt="Open to work" height="22" /> &nbsp; Open to **Full-Stack and Java Backend internships**.
 
 ## Selected projects
 
