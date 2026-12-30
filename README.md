@@ -1,7 +1,6 @@
-# Akira
-
-Java Backend Engineering · Software Engineering Student at Saigon University  
-Ho Chi Minh City, Vietnam
+<h1 align="center">Hi, I'm Akira.</h1>
+<p align="center"><strong>Java Backend Engineering · Software Engineering Student</strong></p>
+<p align="center">Saigon University · Ho Chi Minh City, Vietnam</p>
 
 I work primarily with Java, Spring Boot and PostgreSQL. I am interested in how systems handle real business rules, data consistency and failures, and how those systems are tested and delivered.
 
@@ -20,13 +19,27 @@ Source code is private.
 
 ## Tech stack
 
-**Backend**  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+**Backend & data**
 
-**Frontend & languages**  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,postgres&amp;theme=light" />
+  <img alt="Java, Spring, PostgreSQL" src="https://skillicons.dev/icons?i=java,spring,postgres&amp;theme=dark" height="44" />
+</picture>
 
-**Testing & delivery**  
-![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+**Frontend & application development**
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,python&amp;theme=light" />
+  <img alt="TypeScript, React, Next.js, Python" src="https://skillicons.dev/icons?i=ts,react,nextjs,python&amp;theme=dark" height="44" />
+</picture>
+
+**Development & delivery**
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,docker,postman&amp;theme=light" />
+  <img alt="Git, GitHub, GitHub Actions, Docker, Postman" src="https://skillicons.dev/icons?i=git,github,githubactions,docker,postman&amp;theme=dark" height="44" />
+</picture>
+
+## GitHub activity
 
 [All public repositories](https://github.com/akira-yami?tab=repositories) · [Contribution activity](https://github.com/akira-yami#js-contribution-activity)
