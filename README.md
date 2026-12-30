@@ -42,4 +42,27 @@ Source code is private.
 
 ## GitHub activity
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akira-yami&amp;theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akira-yami&amp;theme=default" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akira-yami&amp;theme=default" width="100%" alt="GitHub contribution activity over the past year" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=akira-yami&amp;theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=akira-yami&amp;theme=default" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=akira-yami&amp;theme=default" width="49%" alt="Public GitHub statistics" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=akira-yami&amp;theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=akira-yami&amp;theme=default" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=akira-yami&amp;theme=default" width="49%" alt="Top languages by repository" />
+</picture>
+
+</div>
+
+<sub>Live public statistics via <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">GitHub Profile Summary Cards</a>. Private repository details are not included.</sub>
+
 [All public repositories](https://github.com/akira-yami?tab=repositories) · [Contribution activity](https://github.com/akira-yami#js-contribution-activity)
