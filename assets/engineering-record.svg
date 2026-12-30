@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="340" viewBox="0 0 1120 340" role="img" aria-labelledby="title desc">
+  <title id="title">Akira public engineering record</title>
+  <desc id="desc">Public repository history snapshot, 30 December 2026. ErisTutor 139 commits, BrewLite A2 224 commits, Malware Detection 351 commits. 714 commits across these repository histories, not individual contribution counts.</desc>
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#142126"/><stop offset="1" stop-color="#0C1016"/></linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8B744C"/><stop offset="1" stop-color="#E8CB90"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#C7AA70" stroke-opacity=".045"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1118" height="338" rx="16" fill="url(#base)" stroke="#675C49"/>
+  <rect x="2" y="2" width="1116" height="336" rx="15" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="36" y="43" font-size="13" letter-spacing="2.8" fill="#CBB27E" font-weight="600">ENGINEERING RECORD</text>
+    <text x="1082" y="43" text-anchor="end" font-size="12" letter-spacing="1.4" fill="#A4B6BA">PUBLIC SNAPSHOT / DEC 2026</text>
+    <path d="M36 62H1084" stroke="#BA9D66" stroke-opacity=".45"/>
+    <text x="36" y="99" font-size="15" letter-spacing=".8" fill="#C5D2D1">SELECTED PUBLIC REPOSITORIES</text>
+    <text x="34" y="181" font-size="76" font-family="Georgia, serif" fill="#E8CB90">714</text>
+    <text x="38" y="208" font-size="19" font-weight="600" fill="#F4F1E7">Commits in project histories</text>
+    <text x="38" y="234" font-size="14" fill="#AAB9BA">Across 3 selected public repos</text>
+    <path d="M406 83V269" stroke="#BA9D66" stroke-opacity=".24"/>
+    <g transform="translate(440 83)">
+      <text x="0" y="15" fill="#E7EBE8" font-size="17" font-weight="600">Malware Detection</text>
+      <text x="640" y="15" fill="#EDD09B" font-size="17" text-anchor="end">351</text>
+      <rect x="0" y="27" width="640" height="10" rx="5" fill="#263439"/>
+      <rect x="0" y="27" width="640" height="10" rx="5" fill="url(#bar)"/>
+      <text x="0" y="77" fill="#E7EBE8" font-size="17" font-weight="600">BrewLite A2</text>
+      <text x="640" y="77" fill="#EDD09B" font-size="17" text-anchor="end">224</text>
+      <rect x="0" y="89" width="640" height="10" rx="5" fill="#263439"/>
+      <rect x="0" y="89" width="408.43" height="10" rx="5" fill="url(#bar)"/>
+      <text x="0" y="139" fill="#E7EBE8" font-size="17" font-weight="600">ErisTutor</text>
+      <text x="640" y="139" fill="#EDD09B" font-size="17" text-anchor="end">139</text>
+      <rect x="0" y="151" width="640" height="10" rx="5" fill="#263439"/>
+      <rect x="0" y="151" width="253.45" height="10" rx="5" fill="url(#bar)"/>
+    </g>
+    <path d="M36 285H1084" stroke="#BA9D66" stroke-opacity=".28"/>
+    <text x="36" y="312" font-size="13" fill="#AAB9BA">Repository history totals, not individual contributions. Private repositories excluded.</text>
+  </g>
+</svg>
