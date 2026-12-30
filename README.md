@@ -2,6 +2,14 @@
 <p align="center"><strong>Java Backend Engineering · Software Engineering Student</strong></p>
 <p align="center">Saigon University · Ho Chi Minh City, Vietnam</p>
 
+<p align="center">
+  <a href="https://web.facebook.com/anhkhang.0603/"><img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Connect on Facebook" /></a>
+  &nbsp;
+  <a href="mailto:phananhkhang0603@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email me" /></a>
+  <br />
+  <a href="mailto:phananhkhang0603@gmail.com">phananhkhang0603@gmail.com</a>
+</p>
+
 I work primarily with Java, Spring Boot and PostgreSQL. I am interested in how systems handle real business rules, data consistency and failures, and how those systems are tested and delivered.
 
 Currently looking for a Java Backend internship.
