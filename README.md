@@ -20,27 +20,12 @@
 
 ## Selected projects
 
-### Ladux &nbsp; <img src="https://img.shields.io/badge/Private_development-8957E5?style=flat-square" alt="Private development" height="22" />
-
-Source code is private.
-
-### [ErisTutor](https://github.com/akira-yami/ErisTutor) &nbsp; <img src="https://img.shields.io/badge/Desktop_application-7C3AED?style=flat-square" alt="Desktop application" height="22" />
-
-Desktop learning companion with Socratic tutoring, a persistent learning model and Live2D interaction.
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" height="22" /> <img src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&amp;logo=godotengine&amp;logoColor=white" alt="Godot" height="22" /> <img src="https://img.shields.io/badge/C%23-68217A?style=flat-square" alt="C#" height="22" /> <img src="https://img.shields.io/badge/SQLite-0F80CC?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQLite" height="22" />
-
-### [BrewLite](https://github.com/akira-yami/BrewLite_A2) &nbsp; <img src="https://img.shields.io/badge/Team_project-0D9488?style=flat-square" alt="Team project" height="22" />
-
-Coffee-ordering PWA with checkout, VNPay Sandbox, PostgreSQL integration tests and automated delivery.
-
-<img src="https://img.shields.io/badge/Next.js-222222?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" height="22" /> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&amp;logo=nestjs&amp;logoColor=white" alt="NestJS" height="22" /> <img src="https://img.shields.io/badge/Prisma-475569?style=flat-square&amp;logo=prisma&amp;logoColor=white" alt="Prisma" height="22" />
-
-### [Malware Detection](https://github.com/akira-yami/malware-detection) &nbsp; <img src="https://img.shields.io/badge/Research-B45309?style=flat-square" alt="Research" height="22" />
-
-Static Windows PE classification research using Python and LightGBM. Reported ROC-AUC of 0.9876 on a 6,000-sample held-out evaluation.
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" height="22" /> <img src="https://img.shields.io/badge/LightGBM-4A7C31?style=flat-square" alt="LightGBM" height="22" />
+| Project | Overview | Stack |
+| :--- | :--- | :--- |
+| **Ladux** | In development · Private repository | — |
+| [**ErisTutor**](https://github.com/akira-yami/ErisTutor) | Desktop AI learning companion with Socratic tutoring and Live2D. | Python, Godot, C#, SQLite |
+| [**BrewLite**](https://github.com/akira-yami/BrewLite_A2) | Coffee-ordering PWA with VNPay Sandbox checkout and automated testing. | Next.js, NestJS, Prisma, PostgreSQL |
+| [**Malware Detection**](https://github.com/akira-yami/malware-detection) | Windows PE classification research · 0.9876 ROC-AUC on a 6,000-sample test set. | Python, LightGBM |
 
 ## Tech stack
 
