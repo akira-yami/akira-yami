@@ -20,9 +20,18 @@
 
 ## Selected projects
 
-| Project | Overview | Stack |
+### [Ladux](https://github.com/akira-yami/Ladux) · Laptop commerce platform
+
+Full-stack commerce system for laptop retail, combining precise SKU-level inventory, secure checkout and AI-assisted product discovery.
+
+- **Commerce & payments:** Transactional checkout, concurrency-safe stock reservation, inventory ledger, purchasing, vouchers, loyalty, store credit and VNPay payment reconciliation and refunds.
+- **Intelligent product discovery:** SmartFit configuration scoring, product comparison and Lux, a catalog-grounded AI advisor powered by Spring AI and pgvector RAG.
+- **Engineering:** Java/Spring Boot modular monolith with 11 domain modules, separate storefront/admin authentication, PostgreSQL migrations, Redis caching and rate limiting, ArchUnit, Testcontainers and automated CI.
+
+**Stack:** Java, Spring Boot, React, TypeScript, PostgreSQL, pgvector, Redis, Spring AI, Docker, Cloudflare R2.
+
+| Other projects | Overview | Stack |
 | :--- | :--- | :--- |
-| **Ladux** | In development · Private repository | — |
 | [**ErisTutor**](https://github.com/akira-yami/ErisTutor) | Desktop AI learning companion with Socratic tutoring and Live2D. | Python, Godot, C#, SQLite |
 | [**BrewLite**](https://github.com/akira-yami/BrewLite_A2) | Coffee-ordering PWA with VNPay Sandbox checkout and automated testing. | Next.js, NestJS, Prisma, PostgreSQL |
 | [**Malware Detection**](https://github.com/akira-yami/malware-detection) | Windows PE classification research · 0.9876 ROC-AUC on a 6,000-sample test set. | Python, LightGBM |
